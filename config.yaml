@@ -1,0 +1,43 @@
+# Example routing configuration for the Swarm Gateway Multiplexer
+agents:
+  Hive:
+    channels:
+      - github
+    work_types:
+      - code
+      - architecture
+  Kilo:
+    channels:
+      - telegram
+    work_types:
+      - alert
+  Beau:
+    channels:
+      - discord
+    work_types:
+      - status
+  Scribe:
+    channels:
+      - telegram
+      - discord
+    work_types:
+      - research
+  Edgeless CC:
+    channels:
+      - github
+      - telegram
+    work_types:
+      - code
+      - architecture
+      - research
+
+channels:
+  github:
+    type: github
+    fallback: null
+  telegram:
+    type: telegram
+    fallback: discord
+  discord:
+    type: discord
+    fallback: null
